@@ -5,8 +5,6 @@ To finish the setup, please follow the next few steps:
 
 1. Visit your [dashboard on Heroku](https://dashboard.heroku.com/apps), click on the app you just deployed.
 2. Take note of the name of the app, it should be in the top-center of the page.
-3. Go to the settings tab, then click the `Reveal Config Vars` button.
-4. Copy the long string in the box to the right of `SECRET_KEY`, we're going to need this.
 
 ## Step 2: Connecting the dots
 
@@ -15,7 +13,7 @@ To finish the setup, please follow the next few steps:
 2. In the settings, on the left select `Webhooks & Services`, then `Add webhook` on the right.
 3. In `Payload URL`, enter the following: `https://<YOUR_APP_NAME>.herokuapp.com/webhook`
   - If your app was called `horse-potato-7182`, this would become `https://horse-potato-7182.herokuapp.com/webhook`.
-4. In `Secret`, add the long string you collected in Step 1.4.
+4. In `Secret`, add whatever you used for `SECRET_KEY` during the deploy installation.
 5. Click the button called `Let me select individual events.`, and make sure `Create` is marked.
 6. Finally, make sure that `Active` is marked, then click `Add webhook`.
 
