@@ -1,1 +1,1 @@
-Welcome to the addon-packager-proxy wiki!
+Please see the pages on the right.
