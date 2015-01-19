@@ -15,7 +15,9 @@ But, first off, we're going to prepare a gist!
       "path": "AmazingAddon",
       "repo": "Amazing-Addon",
       "curse": "amazing-addon",
-      "wowi": "87162"
+      "wowi": "87162",
+      "changelog": true,
+      "changelogPath": "docs/CHANGES.md"
    }
 ]
 ```
@@ -26,6 +28,9 @@ But, first off, we're going to prepare a gist!
   - Example: `amazing-addon` in `http://www.curse.com/addons/wow/amazing-addon`
 - `wowi` is the id for the addon on WowInterface, also commonly seen in the urls.
   - Example: `87162` in `http://www.wowinterface.com/downloads/info87162-AmazingAddon.html`
+- `changelog` must be set to `true` if you want the app to update the changelog on WowInterface.
+- `changelogPath` full path to the changelog file.
+  - Defaults to `CHANGELOG.md`
 
 To add more, just chain objects together.
 See [my list](https://gist.github.com/p3lim/a04cf78336885b350b64) if you're confused.
@@ -39,6 +44,6 @@ Example: `a04cf78336885b350b64` in `https://gist.github.com/p3lim/a04cf78336885b
 And there you go, that's your ID.  
 Use this string of letters and digits for the GIST_ID input in the deploy prompt.
 
-### Updating
+### Updating the list
 
 Whenever you want to change your project list, let say add, remove or change an addon's details, just do your changes and save it, the gist uses the same ID forever.
