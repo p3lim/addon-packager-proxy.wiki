@@ -28,7 +28,7 @@ But, first off, we're going to prepare a gist!
   - Example: `amazing-addon` in `http://www.curse.com/addons/wow/amazing-addon`
 - `wowi` is the id for the addon on WowInterface, also commonly seen in the urls.
   - Example: `87162` in `http://www.wowinterface.com/downloads/info87162-AmazingAddon.html`
-- `changelog` must be set to `true` if you want the app to update the changelog on WowInterface.
+- `changelog` must be set to `true` if you want the app to update the changelog on WowInterface. See [this wiki page](https://github.com/p3lim/addon-packager-proxy/wiki/Changelog) for more details.
 - `changelogPath` full path to the changelog file.
   - Defaults to `CHANGELOG.md`
 
