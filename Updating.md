@@ -17,8 +17,7 @@ To update manually, execute the following steps locally:
 1. `git clone https://github.com/p3lim/addon-packager-proxy.git`
 2. `cd addon-packager-proxy`
 3. `git remote add heroku https://git.heroku.com/<app-name>.git`
-   - Replace `<app-name>` with the name of your app, for example, if it's "horse-potato-7182",  
-the url should look like this: `https://git.heroku.com/horse-potato-7182.git`
+   - Replace `<app-name>` with the name of your app, for example, if it's "horse-potato-7182", the url should look like this: `https://git.heroku.com/horse-potato-7182.git`
 4. `git pull origin master`
 5. `git push heroku master -f`
 6. Wait for everything to finish
