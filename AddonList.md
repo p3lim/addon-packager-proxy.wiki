@@ -3,7 +3,7 @@ Well, don't worry, I'm here to help!
 
 ### Gists!
 
-The app requires a list of the projects you want to use with the app, and a bit of details about each project.  
+The app requires a list of the addons you want to use with the app, and a bit of details about each addon.  
 But, first off, we're going to prepare a gist!
 
 1. Visit [gist.github.com](https://gist.github.com/), you will be greeted with a few text input fields.
@@ -46,4 +46,4 @@ Use this string of letters and digits for the GIST_ID input in the deploy prompt
 
 ### Updating the list
 
-Whenever you want to change your project list, let say add, remove or change an addon's details, just do your changes and save it, the gist uses the same ID forever.
+Whenever you want to change your addons list, let say add, remove or change an addon's details, just do your changes and save it, the gist uses the same ID forever.
