@@ -14,16 +14,19 @@ This method with ensure that you don't miss any possible environment variable ch
 The app on Heroku is a Git repository, and we can push to it like any other.  
 To update manually, execute the following steps locally:
 
-1. `git clone https://github.com/p3lim/addon-packager-proxy.git`
-2. `cd addon-packager-proxy`
-3. `git remote add heroku https://git.heroku.com/<app-name>.git`
+1. Download and install the [Heroku Toolbelt](https://toolbelt.heroku.com/).
+2. `heroku login`
+  - This is using your normal Heroku credentials.
+3. `git clone https://github.com/p3lim/addon-packager-proxy.git`
+4. `cd addon-packager-proxy`
+5. `git remote add heroku https://git.heroku.com/<app-name>.git`
    - Replace `<app-name>` with the name of your app, for example, if the  
 name of your app is "horse-potato-7182", the url should look like this:  
 `https://git.heroku.com/horse-potato-7182.git`
-4. `git pull origin master`
-5. `git push heroku master -f`
-6. Wait for everything to finish
+6. `git pull origin master`
+7. `git push heroku master -f`
+8. Wait for everything to finish.
 
-If this not your first time updating, steps 4 through 6 is sufficient.
+If this not your first time updating, steps 6 through 8 is sufficient.
 
 This method does _not_ make sure you've got the right environment variables, if you update this way you'll have to make sure everything runs smoothly yourself.
