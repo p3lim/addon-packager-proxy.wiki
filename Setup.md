@@ -20,4 +20,6 @@ To finish the setup, please follow the next few steps:
 And you're done!  
 Keep in mind that you need to do this for all of the addons you want to use with the tool (unless you're using an organization).
 
-If you want to learn about how to use the changelog feature, please see [this wiki article](https://github.com/p3lim/addon-packager-proxy/wiki/Changelog) about that.
+If you want to learn about how to use the changelog feature, see [this wiki article](https://github.com/p3lim/addon-packager-proxy/wiki/Changelog).
+
+If you want to learn about updating, see [this wiki article](https://github.com/p3lim/addon-packager-proxy/wiki/Updating).
