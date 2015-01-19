@@ -8,7 +8,7 @@ To finish the setup, please follow the next few steps:
 
 ### Step 2: Connecting the dots
 
-1. Visit your repositories on GitHub that you added in your project list earlier.
+1. Visit your repositories on GitHub that you added in your [addons list](https://github.com/p3lim/addon-packager-proxy/wiki/AddonList) earlier.
   - Alternatively, if you're hosting your addons in a organization, go there instead.
 2. In the settings, on the left select `Webhooks & Services`, then `Add webhook` on the right.
 3. In `Payload URL`, enter the following: `https://<YOUR_APP_NAME>.herokuapp.com/webhook`
