@@ -13,7 +13,7 @@ Hopefully that won't be an issue in the future, as the administrators at WowInte
 
 -
 
-The CurseForge packager normally takes the git commits since the last tag and makes a changelog of it's own, then provides that in the zip file.
+The CurseForge packager normally takes the commit log since the last tag and makes a changelog of it's own, then provides that in the zip file.
 
 To get rid of that behavior and make packager and everything else Curse use your shiny changelog in markdown, please follow these steps:
 
