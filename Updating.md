@@ -1,0 +1,28 @@
+A new version is out, and you'd probably want to update to it.
+
+There are two methods of doing this, you pick what you want.
+
+## Replacing the app
+
+Visit your [Heroku dashboard](https://dashboard.heroku.com/apps), go to the settings and delete your app.  
+Deploy a new one from the [project page](https://github.com/p3lim/addon-packager-proxy), then follow the setup again, replacing the webhooks.
+
+This method with ensure that you don't miss any possible environment variable changes.
+
+## The Git way
+
+The app on Heroku is a Git repository, and we can push to it like any other.  
+To update manually, execute the following steps locally:
+
+1. `git clone https://github.com/p3lim/addon-packager-proxy.git`
+2. `cd addon-packager-proxy`
+3. `git remote add heroku https://git.heroku.com/<app-name>.git`
+   - Replace `<app-name>` with the name of your app, for example, if it's "horse-potato-7182",  
+the url should look like this: `https://git.heroku.com/horse-potato-7182.git`
+4. `git pull origin master`
+5. `git push heroku master -f`
+6. Wait for everything to finish
+
+If this not your first time updating, steps 4 through 6 is sufficient.
+
+This method does _not_ make sure you've got the right environment variables, if you update this way you'll have to make sure everything runs smoothly yourself.
