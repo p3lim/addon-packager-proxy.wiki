@@ -1,12 +1,12 @@
 So, you've just deployed the application, and you might ask yourself; what now?  
 To finish the setup, please follow the next few steps:
 
-## Step 1: Gathering intel
+### Step 1: Gathering intel
 
 1. Visit your [dashboard on Heroku](https://dashboard.heroku.com/apps), click on the app you just deployed.
 2. Take note of the name of the app, it should be in the top-center of the page.
 
-## Step 2: Connecting the dots
+### Step 2: Connecting the dots
 
 1. Visit your repositories on GitHub that you added in your project list earlier.
   - Alternatively, if you're hosting your addons in a organization, go there instead.
@@ -21,5 +21,8 @@ And you're done!
 Keep in mind that you need to do this for all of the addons you want to use with the tool (unless you're using an organization).
 
 If you want to learn about how to use the changelog feature, see [this wiki article](https://github.com/p3lim/addon-packager-proxy/wiki/Changelog).
+
+
+### Step 3: Updating
 
 If you want to learn about updating, see [this wiki article](https://github.com/p3lim/addon-packager-proxy/wiki/Updating).
