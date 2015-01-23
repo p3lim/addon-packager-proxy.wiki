@@ -6,7 +6,7 @@ There are two methods of doing this, you pick what you want.
 
 1. Visit your [Heroku dashboard](https://dashboard.heroku.com/apps), go to the settings and delete your app.  
 2. Deploy a new one from the [project page](https://github.com/p3lim/addon-packager-proxy).
- - If you use the exact same name for the new app as the old, you can skip step 3.
+ - If you use the **exact** same name for the new app as the old, you can skip step 3.
 3. Follow the [rest of the setup](https://github.com/p3lim/addon-packager-proxy/wiki/Setup) again.
 
 This method with ensure that you don't miss any possible environment variable changes.
@@ -31,4 +31,4 @@ name of your app is "horse-potato-7182", the url should look like this:
 
 If this not your first time updating, steps 6 through 8 is sufficient.
 
-This method does _not_ make sure you've got the right environment variables, if you update this way you'll have to make sure everything runs smoothly yourself.
+This method does *not* make sure you've got the right environment variables, if you update this way you'll have to make sure everything runs smoothly yourself.
