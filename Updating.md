@@ -5,7 +5,9 @@ There are two methods of doing this, you pick what you want.
 ## Replacing the app
 
 1. Visit your [Heroku dashboard](https://dashboard.heroku.com/apps), go to the settings and delete your app.  
-2. Deploy a new one from the [project page](https://github.com/p3lim/addon-packager-proxy), then follow the setup again, replacing the webhooks.
+2. Deploy a new one from the [project page](https://github.com/p3lim/addon-packager-proxy).
+ - If you use the exact same name for the new app as the old, you can skip step 3.
+3. Follow the [rest of the setup](https://github.com/p3lim/addon-packager-proxy/wiki/Setup) again.
 
 This method with ensure that you don't miss any possible environment variable changes.
 
