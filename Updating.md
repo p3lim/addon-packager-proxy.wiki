@@ -29,6 +29,6 @@ name of your app is "horse-potato-7182", the url should look like this:
 7. `git push heroku master -f`
 8. Wait for everything to finish.
 
-If this not your first time updating, steps 6 through 8 is sufficient.
+If this is not your first time updating, steps 6 through 8 are sufficient.
 
 This method does *not* make sure you've got the right environment variables, if you update this way you'll have to make sure everything runs smoothly yourself.
