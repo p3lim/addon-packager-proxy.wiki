@@ -11,8 +11,8 @@ To finish the setup, please follow the next few steps:
 1. Visit your repositories on GitHub that you added in your [addons list](https://github.com/p3lim/addon-packager-proxy/wiki/AddonList) earlier.
   - Alternatively, if you're hosting your addons in a organization, go there instead.
 2. In the settings, on the left select `Webhooks & Services`, then `Add webhook` on the right.
-3. In `Payload URL`, enter the following: `https://<YOUR_APP_NAME>.herokuapp.com/webhook`
-  - If your app was called `horse-potato-7182`, this would become `https://horse-potato-7182.herokuapp.com/webhook`.
+3. In `Payload URL`, enter the following: `https://<YOUR_APP_NAME>.herokuapp.com/`
+  - If your app was called `horse-potato-7182`, this would become `https://horse-potato-7182.herokuapp.com/`.
 4. In `Secret`, add whatever you used for `SECRET_KEY` during the deploy installation.
 5. Click the button called `Let me select individual events.`, and make sure `Create` is marked.
 6. Finally, make sure that `Active` is marked, then click `Add webhook`.
