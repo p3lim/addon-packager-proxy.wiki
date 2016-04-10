@@ -1,8 +1,3 @@
-So, you were getting good and ready to deploy the app, and stumbled upon this page.  
-Well, don't worry, I'm here to help!
-
-### Gists!
-
 The app requires a list of the addons you want to use with the app, and a bit of details about each addon.  
 But, first off, we're going to prepare a gist!
 
