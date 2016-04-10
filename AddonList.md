@@ -25,7 +25,7 @@ But, first off, we're going to prepare a gist!
   - Example: `87162` in `http://www.wowinterface.com/downloads/info87162-AmazingAddon.html`
 - `changelog` must be set to `true` if you want the app to update the changelog on WowInterface. See [this wiki page](https://github.com/p3lim/addon-packager-proxy/wiki/Changelog) for more details.
 - `changelogPath` full path to the changelog file.
-  - Defaults to `CHANGELOG.md`
+  - Defaults to `/CHANGELOG.md`
 
 To add more, just chain objects together.
 See [my list](https://gist.github.com/p3lim/a04cf78336885b350b64) if you're confused.
