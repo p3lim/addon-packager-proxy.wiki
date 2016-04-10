@@ -26,7 +26,7 @@ manual-changelog:
    markup-type: markdown
 ```
 
-Change `CHANGELOG.md` to whatever the name is for your file is.
+Change `CHANGELOG.md` to whatever the path for your file is.
 
 And voilá, you've got the same changelog across Curse as well!  
 Please see the [CurseForge knowledge base](http://www.curseforge.com/wiki/projects/pkgmeta-file/) for more information about the .pkgmeta file.
