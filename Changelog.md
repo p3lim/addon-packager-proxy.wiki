@@ -19,7 +19,7 @@ The CurseForge packager normally takes the commit log since the last tag and mak
 To get rid of that behavior and make packager and everything else Curse use your shiny changelog in markdown, please follow these steps:
 
 1. Create a `.pkgmeta` file in the root directory of your addon.
-2. Add the following bit of text to it:
+2. Add the following bit of text to it (spaces are important):
 ```YAML
 manual-changelog:
    filename: CHANGELOG.md
