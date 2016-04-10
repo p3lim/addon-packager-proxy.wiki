@@ -1,4 +1,4 @@
-So you want to let the app to update your changelog on WowInterface, you're brave!
+So you want to let the app update your changelog on WowInterface, you're brave!
 
 Let's start off with the requirements:
 
