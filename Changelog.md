@@ -3,7 +3,7 @@ So you want to let the app update your changelog on WowInterface, you're brave!
 Let's start off with the requirements:
 
 - Changelog file must be written in [Markdown](http://daringfireball.net/projects/markdown).
-- It must be present in the repository on CurseForge.
+- It must be present in the repository on GitHub.
 - Changelogs must be enabled (per addon) in the [addon list](https://github.com/p3lim/addon-packager-proxy/wiki/AddonList#gists).
 
 The app will take the changelog file, convert its contents to BBCode, then upload that to WowInterface along with the zip file.
