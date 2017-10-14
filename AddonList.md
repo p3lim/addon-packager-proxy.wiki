@@ -3,7 +3,7 @@ But, first off, we're going to prepare a gist!
 
 1. Visit [gist.github.com](https://gist.github.com/), you will be greeted with a few text input fields.
 2. Where it says `Name this file...`, type `addons.json`. This will turn the dropdown next to it to `Language: JSON`.
-3. In big text input field, we're going to add something called a JSON array of objects. Follow this syntax:
+3. In the big text input field, we're going to add something called a _JSON array of objects_. Follow this syntax:
 ```JSON
 [
    {
