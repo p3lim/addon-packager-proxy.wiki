@@ -8,7 +8,7 @@ The app will take the changelog file, convert its contents to BBCode, then uploa
 
 __Fair warning__: The converter is in alpha quality and is prone to mistakes.
 
-(Hopefully that won't be an issue in the future, as the administrators at WowInterface have been bombarded with requests to add support for Markdown lately.)
+(Hopefully this won't be an issue in the future, as the administrators at WowInterface have been bombarded with requests to add support for Markdown lately, which is where we need to convert stuff.)
 
 The CurseForge packager normally takes the commit log since the last tag and makes a changelog of it's own, then provides that in the zip file.
 
